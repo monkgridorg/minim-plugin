@@ -1,0 +1,15 @@
+{
+  "name": "minimtodo",
+  "description": "Minim's own plugin for Claude.",
+  "owner": {
+    "name": "MonkGrid (OPC) Private Limited",
+    "email": "hello@monkgrid.com"
+  },
+  "plugins": [
+    {
+      "name": "minim",
+      "source": "./",
+      "description": "Work with your Minim to-do list from Claude: plan your day, turn notes into tasks, review your week, break a big task into steps, and keep your coding work on your list."
+    }
+  ]
+}

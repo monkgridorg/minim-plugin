@@ -1,0 +1,20 @@
+{
+  "name": "minim",
+  "displayName": "Minim",
+  "version": "2026.12.23",
+  "description": "Work with your Minim to-do list from Claude: plan your day, turn notes into tasks, review your week, break a big task into steps, and keep your coding work on your list.",
+  "author": {
+    "name": "MonkGrid (OPC) Private Limited",
+    "email": "hello@monkgrid.com",
+    "url": "https://minimtodo.com"
+  },
+  "homepage": "https://minimtodo.com/connect",
+  "repository": "https://github.com/monkgridorg/minim-plugin",
+  "license": "MIT",
+  "keywords": ["todo", "to-do list", "tasks", "planning", "reminders", "productivity"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://minimtodo.com/connect",
+  "supportUrl": "https://minimtodo.com/support",
+  "privacyPolicyUrl": "https://minimtodo.com/privacy",
+  "termsOfServiceUrl": "https://minimtodo.com/terms"
+}

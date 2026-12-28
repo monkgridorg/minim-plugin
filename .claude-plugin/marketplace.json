@@ -9,7 +9,7 @@
     {
       "name": "minim",
       "source": "./",
-      "description": "Work with your Minim to-do list from Claude: plan your day, turn notes into tasks, review your week, break a big task into steps, and keep your coding work on your list."
+      "description": "A to-do list for you and Claude: add tasks in your own words, plan your day, turn notes into tasks, review your week and break a big task into steps. Your list is on iPhone, iPad, Mac, Apple Watch and the web."
     }
   ]
 }

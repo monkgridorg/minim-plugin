@@ -1,8 +1,8 @@
 {
   "name": "minim",
-  "displayName": "Minim",
-  "version": "2026.12.23",
-  "description": "Work with your Minim to-do list from Claude: plan your day, turn notes into tasks, review your week, break a big task into steps, and keep your coding work on your list.",
+  "displayName": "Minim: To Do List",
+  "version": "2026.12.28",
+  "description": "A to-do list for you and Claude: add tasks in your own words, plan your day, turn notes into tasks, review your week and break a big task into steps. Your list is on iPhone, iPad, Mac, Apple Watch and the web.",
   "author": {
     "name": "MonkGrid (OPC) Private Limited",
     "email": "hello@monkgrid.com",

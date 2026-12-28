@@ -1,6 +1,6 @@
-# Minim
+# Minim: To Do List
 
-Work with your [Minim](https://minimtodo.com) to-do list from Claude. Minim is a calm to-do app for iPhone, iPad, Mac, Apple Watch and the web. This plugin connects Claude to your own list through Minim's official MCP server, and adds five skills that use it well.
+A to-do list for you and Claude. [Minim](https://minimtodo.com) is a calm to-do app for iPhone, iPad, Mac, Apple Watch and the web. This plugin connects Claude to your own list through Minim's official MCP server, and adds five skills that use it well.
 
 ## What you can ask
 

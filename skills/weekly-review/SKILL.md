@@ -7,7 +7,7 @@ description: Review the week in the person's Minim to-do list. Shows what got do
 
 Look back, clear what is stuck, and leave the person with a list they trust. Read everything first; change nothing until they decide.
 
-This works through the Minim connector. If its tools are missing or want a sign-in, ask the person to connect Minim, and stop there.
+This works through Minim's tools. If they are missing or want a sign-in, ask the person to connect Minim, and stop there.
 
 ## Look
 
@@ -20,6 +20,8 @@ Take today's date from the conversation, in the person's own time zone, not UTC;
 - `list_lists`: lists and projects with their open tasks.
 
 A day in Minim is the day the person meant to do a task, not a deadline: a past day means it was not done yet, not that it is overdue.
+
+If a result has `emptyAccount`, there is nothing to review: the account has no tasks yet. Say so, with the reason it gives, and offer to put in what is on the person's mind.
 
 Tasks do not show their age. When it matters, `list_activity` on a few of the oldest shows when each was created and how often its day moved. Do this for five or so, not for all.
 

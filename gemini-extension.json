@@ -1,0 +1,10 @@
+{
+  "name": "minim",
+  "version": "2026.12.28",
+  "description": "A to-do list for you and your AI app: add tasks in your own words, plan your day, turn notes into tasks, review your week and break a big task into steps. Your list is on iPhone, iPad, Mac, Apple Watch and the web.",
+  "mcpServers": {
+    "minim": {
+      "httpUrl": "https://minimtodo.com/mcp"
+    }
+  }
+}

@@ -7,7 +7,7 @@ description: Keep coding work on the person's Minim to-do list. Saves a plan, TO
 
 Minim is the person's own list, next to their groceries. Put there only what they asked for, in words that make sense away from the code.
 
-This works through the Minim connector. If its tools are missing or want a sign-in, ask the person to connect Minim, and stop there.
+This works through Minim's tools. If they are missing or want a sign-in, ask the person to connect Minim, and stop there.
 
 ## Save work
 

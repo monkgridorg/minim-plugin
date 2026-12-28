@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "minim",
+  "displayName": "Minim: To Do List",
+  "version": "2026.12.28",
+  "description": "A to-do list for you and your AI app: add tasks in your own words, plan your day, turn notes into tasks, review your week and break a big task into steps. Your list is on iPhone, iPad, Mac, Apple Watch and the web.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "What is on my to-do list today?",
+    "Plan my day.",
+    "Let's do my weekly review."
+  ],
+  "author": {
+    "name": "MonkGrid (OPC) Private Limited",
+    "email": "hello@monkgrid.com",
+    "url": "https://minimtodo.com"
+  },
+  "homepage": "https://minimtodo.com/connect",
+  "repository": "https://github.com/monkgridorg/minim-plugin",
+  "license": "MIT",
+  "keywords": [
+    "todo",
+    "to-do list",
+    "tasks",
+    "planning",
+    "reminders",
+    "productivity"
+  ]
+}

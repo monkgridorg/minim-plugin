@@ -7,7 +7,7 @@ description: Plan the person's day from their Minim to-do list. Looks at the tas
 
 Make a day the person can really finish. Propose first; change Minim only after they agree.
 
-This works through the Minim connector. If its tools are missing or want a sign-in, ask the person to connect Minim, and stop there.
+This works through Minim's tools. If they are missing or want a sign-in, ask the person to connect Minim, and stop there.
 
 ## Look
 
@@ -15,6 +15,8 @@ This works through the Minim connector. If its tools are missing or want a sign-
 2. `list_tasks` with view `today`: the open tasks of today and of earlier days, flagged first. Follow `nextCursor` until it is null.
 3. `list_tasks` with view `flagged`: flagged tasks with a later day or no day may belong in today too.
 4. Use `get_task` only for the few tasks whose size you cannot judge from the title: it shows the note, steps and comments.
+
+If a result has `emptyAccount`, this is not a clear day: the account has no tasks yet. Say so, with the reason it gives, and offer to put in what is on the person's mind.
 
 A day in Minim is the day the person meant to do a task, not a deadline: a past day means it was not done yet, not that it is late.
 

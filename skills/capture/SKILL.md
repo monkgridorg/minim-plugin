@@ -7,7 +7,7 @@ description: Turn text into tasks in the person's Minim to-do list, with days, l
 
 Get the real actions out of the text and into Minim, so that each one is clear a week from now.
 
-This works through the Minim connector. If its tools are missing or want a sign-in, ask the person to connect Minim, and stop there.
+This works through Minim's tools. If they are missing or want a sign-in, ask the person to connect Minim, and stop there.
 
 ## Read
 

@@ -7,7 +7,7 @@ description: Break a big or vague task in the person's Minim to-do list into cle
 
 Make the first move obvious, without making a second to-do list out of one task.
 
-This works through the Minim connector. If its tools are missing or want a sign-in, ask the person to connect Minim, and stop there.
+This works through Minim's tools. If they are missing or want a sign-in, ask the person to connect Minim, and stop there.
 
 ## Look
 

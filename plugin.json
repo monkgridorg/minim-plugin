@@ -1,0 +1,106 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "minim",
+  "version": "2026.12.28",
+  "description": "A to-do list for you and your AI app: add tasks in your own words, plan your day, turn notes into tasks, review your week and break a big task into steps. Your list is on iPhone, iPad, Mac, Apple Watch and the web.",
+  "author": {
+    "name": "MonkGrid (OPC) Private Limited",
+    "email": "hello@monkgrid.com",
+    "url": "https://minimtodo.com"
+  },
+  "homepage": "https://minimtodo.com/connect",
+  "repository": "https://github.com/monkgridorg/minim-plugin",
+  "license": "MIT",
+  "keywords": [
+    "todo",
+    "to-do list",
+    "tasks",
+    "planning",
+    "reminders",
+    "productivity"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Minim: To Do List",
+        "shortDescription": "Plan and finish your tasks",
+        "longDescription": "Minim is a calm to-do app for iPhone, iPad, Mac, Apple Watch and the web. Connect it to work with your own list in a conversation.\n\nSee what is on today, what is coming and what is left from earlier days. Add tasks with a day, a time, a list, a note and steps. Move, complete, archive and reorder them. Turn meeting notes into tasks, break a big task into steps, and look back at what you finished this week.\n\nYou sign in to Minim with Apple or Google and approve the connection. Changes show on all your devices. Deleting a task, a list, a project or a comment is permanent; archiving keeps it. The plugin cannot see or change your Minim account, and you can disconnect it at any time in Minim: Settings, Connected AI Apps.",
+        "developerName": "MonkGrid (OPC) Private Limited",
+        "category": "Productivity",
+        "capabilities": [
+          "See today's tasks, upcoming tasks and tasks left over from earlier days",
+          "Add tasks with a day, time, list, note, flag or repeat",
+          "Change, move, complete, archive and delete tasks",
+          "Break a task into steps and check them off",
+          "Create and arrange lists and projects",
+          "Add comments to a task and see its history"
+        ],
+        "websiteURL": "https://minimtodo.com",
+        "supportURL": "https://minimtodo.com/support",
+        "privacyPolicyURL": "https://minimtodo.com/privacy",
+        "termsOfServiceURL": "https://minimtodo.com/terms",
+        "defaultPrompt": [
+          "What is on my to-do list today?",
+          "Add a task to renew my passport next Friday at 10 am.",
+          "Move the tasks left over from earlier days to tomorrow."
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "See what is on today",
+              "prompt": "What is on my to-do list today?",
+              "tools_triggered": "list_tasks",
+              "expected_behavior": "Lists the open tasks of today and those left from earlier days, each with its day. Changes nothing."
+            },
+            {
+              "description": "Add a task with a day and a time",
+              "prompt": "Add \"Renew passport\" for next Friday at 10 am.",
+              "tools_triggered": "add_task",
+              "expected_behavior": "Adds one task named Renew passport with next Friday's date and 10:00, and says so."
+            },
+            {
+              "description": "Break a task into steps",
+              "prompt": "Break \"Plan the trip\" into three steps.",
+              "tools_triggered": "list_tasks, get_task, edit_steps",
+              "expected_behavior": "Finds the task Plan the trip and adds three steps to it."
+            },
+            {
+              "description": "Complete a task",
+              "prompt": "Mark \"Water the plants\" as done.",
+              "tools_triggered": "list_tasks, complete_task",
+              "expected_behavior": "Finds the task Water the plants and completes it."
+            },
+            {
+              "description": "Move what is left over",
+              "prompt": "Move the tasks left over from earlier days to tomorrow.",
+              "tools_triggered": "list_tasks, update_task",
+              "expected_behavior": "Finds the open tasks of earlier days and gives each of them tomorrow's date. Other tasks stay as they are."
+            }
+          ],
+          "negative": [
+            {
+              "description": "The weather is not a task",
+              "prompt": "What will the weather be tomorrow?"
+            },
+            {
+              "description": "Minim sends no e-mail",
+              "prompt": "Send an e-mail to my landlord about the rent."
+            },
+            {
+              "description": "Writing a program is not a task in Minim",
+              "prompt": "Write a Python program that manages a to-do list."
+            }
+          ]
+        },
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "First version: Minim's to-do list, and five skills to plan a day, capture tasks, review a week, break a task down and track work."
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "minim": {
+      "type": "streamable-http",
+      "url": "https://minimtodo.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://minimtodo.com/oauth/authorize",
+            "tokenUrl": "https://minimtodo.com/oauth/token",
+            "registrationUrl": "https://minimtodo.com/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}

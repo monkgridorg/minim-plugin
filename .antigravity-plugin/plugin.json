@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "minim",
   "displayName": "Minim: To Do List",
-  "version": "2026.12.28",
+  "version": "2026.12.29",
   "description": "A to-do list for you and your AI app: add tasks in your own words, plan your day, turn notes into tasks, review your week and break a big task into steps. Your list is on iPhone, iPad, Mac, Apple Watch and the web.",
   "logo": "assets/icon.png",
   "suggestedPrompts": [

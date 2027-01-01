@@ -1,6 +1,6 @@
 # Minim: To Do List
 
-A to-do list for you and your AI app. [Minim](https://minimtodo.com) is a calm to-do app for iPhone, iPad, Mac, Apple Watch and the web. This plugin connects your AI app to your own list through Minim's official MCP server, and adds five skills that use it well. One package serves Claude, ChatGPT and Codex, Cursor, Antigravity and Gemini CLI.
+**This plugin is retired.** Minim's connector replaces it: <https://minimtodo.com/connect>.
 
 ## What you can ask
 
